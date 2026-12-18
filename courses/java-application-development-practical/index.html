@@ -1,0 +1,682 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Practical Based on Java Application Development - experiments, objectives, outcomes and references at Parmeshwar's Academics.">
+
+    <title>Java Application Development Practical | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+
+    <style>
+        .course-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 14px;
+            margin: 28px 0;
+        }
+
+        .overview-item {
+            padding: 16px 18px;
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            line-height: 1.65;
+        }
+
+        .overview-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .syllabus-section {
+            margin: 34px 0;
+        }
+
+        .syllabus-card {
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            padding: 22px;
+            margin: 18px 0;
+            line-height: 1.8;
+        }
+
+        .syllabus-card h3 {
+            margin-top: 0;
+            margin-bottom: 14px;
+        }
+
+        .syllabus-card ul,
+        .syllabus-card ol {
+            padding-left: 24px;
+            margin-top: 8px;
+        }
+
+        .syllabus-card li {
+            margin: 8px 0;
+        }
+
+        .experiment-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .experiment-table th,
+        .experiment-table td {
+            border: 1px solid var(--border-color, #d5dbe3);
+            padding: 11px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .experiment-table th {
+            font-weight: 700;
+        }
+
+        .experiment-table tr:nth-child(even) {
+            background: var(--card-background, rgba(127, 127, 127, 0.06));
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .course-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 42px 0 52px;
+        }
+
+        @media (max-width: 600px) {
+            .syllabus-card {
+                padding: 16px;
+            }
+
+            .experiment-table th,
+            .experiment-table td {
+                padding: 8px;
+                font-size: 0.92rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <p>
+                Computer Science | Java Programming Laboratory
+            </p>
+
+            <h2>
+                Java Application Development Practical
+            </h2>
+
+            <p>
+                Develop, test and debug Java programs through
+                hands-on experiments covering threads, generics,
+                interfaces, data conversion, database operations
+                and web application development.
+            </p>
+
+            <a href="#experiments" class="primary-button">
+                Explore Practical Experiments
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main class="container">
+
+
+        <!-- =====================================================
+             COURSE INFORMATION
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Information
+            </h2>
+
+            <div class="course-overview">
+
+                <div class="overview-item">
+                    <strong>Course Code</strong>
+                    MIT41MMP506
+                </div>
+
+                <div class="overview-item">
+                    <strong>Course Title</strong>
+                    Practical Based on Java Application Development
+                </div>
+
+                <div class="overview-item">
+                    <strong>Credits</strong>
+                    1
+                </div>
+
+                <div class="overview-item">
+                    <strong>Teaching Scheme</strong>
+                    L-0, P-2
+                </div>
+
+                <div class="overview-item">
+                    <strong>Internal Assessment</strong>
+                    30
+                </div>
+
+                <div class="overview-item">
+                    <strong>External ESE</strong>
+                    20
+                </div>
+
+                <div class="overview-item">
+                    <strong>Total Marks</strong>
+                    50
+                </div>
+
+            </div>
+
+            <div class="syllabus-card">
+
+                <h3>
+                    Evaluation Scheme
+                </h3>
+
+                <p>
+                    Internal: 30 marks |
+                    External Practical (PR): 20 marks |
+                    Total: 50 marks
+                </p>
+
+                <p>
+                    <strong>Abbreviations:</strong>
+                    L- Lecture, T-Tutorial, P-Practical,
+                    CA- Continuous Assessment,
+                    ESE- End Semester Examination,
+                    PR-Practical.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COURSE OBJECTIVES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Objectives
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ul>
+
+                    <li>
+                        Develop error-free Java programs.
+                    </li>
+
+                    <li>
+                        Learn how to write, test, and debug
+                        advanced-level of OOP using Java.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COURSE OUTCOMES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Outcomes
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    After completion of the course the student
+                    will be able to:
+                </p>
+
+                <div class="table-wrapper">
+
+                    <table class="experiment-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Sr. No.</th>
+                                <th>Course Outcome</th>
+                                <th>
+                                    Cognitive Level as per Bloom Taxonomy
+                                </th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+
+                                <td>
+                                    Students will design and implement
+                                    programs in the Java programming
+                                    language that make strong use of
+                                    classes and objects.
+                                </td>
+
+                                <td>
+                                    L1, L2, L3, L4
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+
+                                <td>
+                                    Develop component-based Java Program
+                                </td>
+
+                                <td>
+                                    L2, L3, L4, L5
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+
+                                <td>
+                                    Update and retrieve the data
+                                    from the databases
+                                </td>
+
+                                <td>
+                                    L5
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             DETAILED SYLLABUS / EXPERIMENTS
+        ====================================================== -->
+
+        <section id="experiments" class="syllabus-section">
+
+            <h2 class="section-title">
+                Detailed Syllabus - Practical Experiments
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    The following practical experiments are
+                    prescribed for Java Application Development.
+                </p>
+
+                <div class="table-wrapper">
+
+                    <table class="experiment-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Experiment No.</th>
+                                <th>Experiment Topics</th>
+                                <th>
+                                    Bloom's Taxonomy Level
+                                </th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>01</td>
+                                <td>
+                                    Write Java Program for Creating a Thread
+                                </td>
+                                <td>L1</td>
+                            </tr>
+
+                            <tr>
+                                <td>02</td>
+                                <td>
+                                    Write Java Program to Creating Multiple
+                                    Threads using isAlive( ) and join()
+                                </td>
+                                <td>L1</td>
+                            </tr>
+
+                            <tr>
+                                <td>03</td>
+                                <td>
+                                    Write Java Program for values( ) and valueOf( )
+                                </td>
+                                <td>L2</td>
+                            </tr>
+
+                            <tr>
+                                <td>04</td>
+                                <td>
+                                    Write Java Program for AnnotatedElement Interface
+                                </td>
+                                <td>L2</td>
+                            </tr>
+
+                            <tr>
+                                <td>05</td>
+                                <td>
+                                    Write Java Program for Generic Class
+                                    with Two Type Parameters
+                                </td>
+                                <td>L3</td>
+                            </tr>
+
+                            <tr>
+                                <td>06</td>
+                                <td>
+                                    Write Java Program for Creating a Generic Method
+                                </td>
+                                <td>L4</td>
+                            </tr>
+
+                            <tr>
+                                <td>07</td>
+                                <td>
+                                    Write Java Program for String Conversion
+                                    and toString( )
+                                </td>
+                                <td>L4</td>
+                            </tr>
+
+                            <tr>
+                                <td>08</td>
+                                <td>
+                                    Write Java Program to Data Conversion
+                                    Using valueOf()
+                                </td>
+                                <td>L4</td>
+                            </tr>
+
+                            <tr>
+                                <td>09</td>
+                                <td>
+                                    Write Java Program to Create Table
+                                </td>
+                                <td>L5</td>
+                            </tr>
+
+                            <tr>
+                                <td>10</td>
+                                <td>
+                                    Write Java Program to Delete Table
+                                </td>
+                                <td>L5</td>
+                            </tr>
+
+                            <tr>
+                                <td>11</td>
+                                <td>
+                                    Design and develop webpages using
+                                    html, java and database connectivity.
+                                </td>
+                                <td>L6</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             BOOKS AND REFERENCES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Books and References
+            </h2>
+
+            <div class="syllabus-card">
+
+                <div class="table-wrapper">
+
+                    <table class="experiment-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Sr. No.</th>
+                                <th>Title</th>
+                                <th>Author</th>
+                                <th>Publisher</th>
+                                <th>Edition</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+                                <td>
+                                    Java 2 Complete Reference by
+                                </td>
+                                <td>
+                                    Herbert Schieldt
+                                </td>
+                                <td>—</td>
+                                <td>
+                                    Sixth Edition
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>
+                                    Core Java Vol 1:
+                                </td>
+                                <td>—</td>
+                                <td>
+                                    Sun Press
+                                </td>
+                                <td>—</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>
+                                    Java: The Complete Reference
+                                </td>
+                                <td>
+                                    Herbert Schildt
+                                </td>
+                                <td>
+                                    McGraw-Hill
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>
+                                    Advance Java
+                                </td>
+                                <td>
+                                    Gajendra Gupta
+                                </td>
+                                <td>
+                                    Laxmi Publication
+                                </td>
+                                <td>—</td>
+                            </tr>
+
+                            <tr>
+                                <td>5</td>
+                                <td>
+                                    Java 2 Complete Reference by
+                                </td>
+                                <td>
+                                    Herbert Schieldt
+                                </td>
+                                <td>—</td>
+                                <td>
+                                    Sixth Edition
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             NAVIGATION
+        ====================================================== -->
+
+        <section class="course-navigation">
+
+            <a href="../../index.html"
+               class="primary-button">
+
+                ← Back to Java Application Development
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Parmeshwar's Academics
+            </h3>
+
+            <p>
+                Digital Learning Platform
+            </p>
+
+            <p>
+                Learn Today. Lead Tomorrow.
+            </p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+
+</html>
