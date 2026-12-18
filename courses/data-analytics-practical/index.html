@@ -1,0 +1,749 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Practical Based on Data Analytics - course information, objectives, outcomes, practical exercises and reference books at Parmeshwar's Academics.">
+
+    <title>Data Analytics Practical | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+          href="../../../assets/css/style.css">
+
+
+    <!-- PAGE-SPECIFIC CSS -->
+
+    <style>
+
+        .course-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 14px;
+            margin: 28px 0;
+        }
+
+        .overview-item {
+            padding: 16px 18px;
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            line-height: 1.65;
+        }
+
+        .overview-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .syllabus-section {
+            margin: 34px 0;
+        }
+
+        .syllabus-card {
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            padding: 22px;
+            margin: 18px 0;
+            line-height: 1.8;
+        }
+
+        .syllabus-card h3 {
+            margin-top: 0;
+            margin-bottom: 14px;
+        }
+
+        .syllabus-card ul,
+        .syllabus-card ol {
+            padding-left: 24px;
+            margin-top: 8px;
+        }
+
+        .syllabus-card li {
+            margin: 8px 0;
+        }
+
+        .practical-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .practical-table th,
+        .practical-table td {
+            border: 1px solid var(--border-color, #d5dbe3);
+            padding: 11px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .practical-table th {
+            font-weight: 700;
+        }
+
+        .practical-table tr:nth-child(even) {
+            background: var(--card-background, rgba(127, 127, 127, 0.06));
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .hours-label {
+            display: inline-block;
+            white-space: nowrap;
+            padding: 3px 9px;
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 18px;
+            font-size: 0.9rem;
+        }
+
+        .course-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 42px 0 52px;
+        }
+
+        @media (max-width: 600px) {
+
+            .syllabus-card {
+                padding: 16px;
+            }
+
+            .practical-table th,
+            .practical-table td {
+                padding: 8px;
+                font-size: 0.92rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <p>
+                Computer Science | Data Analytics Laboratory
+            </p>
+
+            <h2>
+                Data Analytics Practical
+            </h2>
+
+            <p>
+                Apply Python programming, NumPy, Pandas and Matplotlib
+                to explore data, handle missing values, manipulate
+                datasets and create meaningful visualizations.
+            </p>
+
+            <a href="#practicals"
+               class="primary-button">
+
+                Explore Practical Exercises
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <main class="container">
+
+
+        <!-- =====================================================
+             COURSE INFORMATION
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Information
+            </h2>
+
+            <div class="course-overview">
+
+
+                <div class="overview-item">
+
+                    <strong>Course Code</strong>
+
+                    ITH41MMP303
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Course Name</strong>
+
+                    Practical Based on Data Analytics
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Semester</strong>
+
+                    Semester-VI
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Course Category</strong>
+
+                    Major Mandatory
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Credits</strong>
+
+                    1
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Teaching Scheme</strong>
+
+                    L-0, P-2
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>Continuous Assessment (CA)</strong>
+
+                    30
+
+                </div>
+
+
+                <div class="overview-item">
+
+                    <strong>End Semester Examination (ESE)</strong>
+
+                    20
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PRE-REQUISITES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Pre-requisites
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    Basics of Programming and Data Science Applications.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             COURSE OBJECTIVES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Objectives
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    The objective of this course is to provide
+                    comprehensive knowledge of python programming
+                    paradigms and Data Analytics.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             COURSE OUTCOMES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Outcomes
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    At the end of the course, the students will
+                    be able to –
+                </p>
+
+                <ul>
+
+
+                    <li>
+
+                        <strong>CO1:</strong>
+
+                        Learn User interface.
+
+                    </li>
+
+
+                    <li>
+
+                        <strong>CO2:</strong>
+
+                        Demonstrate the use of built-in objects of Python.
+
+                    </li>
+
+
+                    <li>
+
+                        <strong>CO3:</strong>
+
+                        Demonstrate significant experience with
+                        python program development environment.
+
+                    </li>
+
+
+                    <li>
+
+                        <strong>CO4:</strong>
+
+                        Implement numerical programming,
+                        data handling and visualization
+                        through NumPy modul
+
+                    </li>
+
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PRACTICAL EXPERIMENTS
+        ====================================================== -->
+
+        <section id="practicals" class="syllabus-section">
+
+            <h2 class="section-title">
+                Content - Practical Exercises
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    The following practical exercises are
+                    prescribed for Data Analytics Practical.
+                </p>
+
+
+                <div class="table-wrapper">
+
+                    <table class="practical-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Sr. No.
+                                </th>
+
+                                <th>
+                                    Description of Practical
+                                </th>
+
+                                <th>
+                                    Practical Hours
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <tr>
+
+                                <td>1</td>
+
+                                <td>
+                                    Demonstrate usage of branching
+                                    and looping statements
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>2</td>
+
+                                <td>
+                                    Demonstrate Recursive functions
+                                    and Demonstrate Lists
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>3</td>
+
+                                <td>
+                                    Demonstrate Tuples and Sets
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>4</td>
+
+                                <td>
+                                    Data Analytics Using Numpy.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>5</td>
+
+                                <td>
+                                    Demonstrate handling of missing data.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>6</td>
+
+                                <td>
+                                    Demonstrate hierarchical indexing.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>7</td>
+
+                                <td>
+                                    Data Manipulation With Pandas.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>8</td>
+
+                                <td>
+                                    Visualization And Matplotlib
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>9</td>
+
+                                <td>
+                                    Demonstrate Scatter Plot
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>10</td>
+
+                                <td>
+                                    Demonstrate 3D plotting
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">2</span>
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>11</td>
+
+                                <td>
+                                    Project
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">10</span>
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             REFERENCE BOOKS
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Reference Books
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ol>
+
+                    <li>
+                        Python Data Science Handbook -
+                        Essential Tools for Working with Data.
+                    </li>
+
+                    <li>
+                        Jake VanderPlas O’Reily Media Inc., 2016.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             NAVIGATION
+        ====================================================== -->
+
+        <section class="course-navigation">
+
+
+            <a href="../data-analytics/index.html"
+               class="primary-button">
+
+                ← Back to Data Analytics
+
+            </a>
+
+
+            <a href="../../index.html"
+               class="primary-button">
+
+                Back to All Courses
+
+            </a>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Parmeshwar's Academics
+            </h3>
+
+            <p>
+                Digital Learning Platform
+            </p>
+
+            <p>
+                Learn Today. Lead Tomorrow.
+            </p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+
+</body>
+
+</html>
