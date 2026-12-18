@@ -1,0 +1,781 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Practical Based on Advanced Java - course information, objectives, outcomes, experiments and learning resources at Parmeshwar's Academics.">
+
+    <title>Advanced Java Practical | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+
+    <style>
+
+        .course-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 14px;
+            margin: 28px 0;
+        }
+
+        .overview-item {
+            padding: 16px 18px;
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            line-height: 1.65;
+        }
+
+        .overview-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .syllabus-section {
+            margin: 34px 0;
+        }
+
+        .syllabus-card {
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 10px;
+            padding: 22px;
+            margin: 18px 0;
+            line-height: 1.8;
+        }
+
+        .syllabus-card h3 {
+            margin-top: 0;
+            margin-bottom: 14px;
+        }
+
+        .syllabus-card ul,
+        .syllabus-card ol {
+            padding-left: 24px;
+            margin-top: 8px;
+        }
+
+        .syllabus-card li {
+            margin: 8px 0;
+        }
+
+        .experiment-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .experiment-table th,
+        .experiment-table td {
+            border: 1px solid var(--border-color, #d5dbe3);
+            padding: 11px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .experiment-table th {
+            font-weight: 700;
+        }
+
+        .experiment-table tr:nth-child(even) {
+            background: var(--card-background, rgba(127, 127, 127, 0.06));
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .hours-label {
+            display: inline-block;
+            white-space: nowrap;
+            padding: 3px 9px;
+            border: 1px solid var(--border-color, #d5dbe3);
+            border-radius: 18px;
+            font-size: 0.9rem;
+        }
+
+        .course-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 42px 0 52px;
+        }
+
+        .resource-link {
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 600px) {
+
+            .syllabus-card {
+                padding: 16px;
+            }
+
+            .experiment-table th,
+            .experiment-table td {
+                padding: 8px;
+                font-size: 0.92rem;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <p>
+                Computer Science | Java Programming Laboratory
+            </p>
+
+            <h2>
+                Advanced Java Practical
+            </h2>
+
+            <p>
+                Gain hands-on experience with Java interfaces,
+                packages, multithreaded programming and interactive
+                applets through structured laboratory experiments.
+            </p>
+
+            <a href="#experiments" class="primary-button">
+                Explore Practical Experiments
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <main class="container">
+
+
+        <!-- =====================================================
+             COURSE INFORMATION
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Information
+            </h2>
+
+            <div class="course-overview">
+
+                <div class="overview-item">
+                    <strong>Course Code</strong>
+                    CAS41M MP305
+                </div>
+
+                <div class="overview-item">
+                    <strong>Course Name</strong>
+                    Practical based on Advanced JAVA
+                </div>
+
+                <div class="overview-item">
+                    <strong>Semester</strong>
+                    Semester VI
+                </div>
+
+                <div class="overview-item">
+                    <strong>Course Category</strong>
+                    Major Mandatory
+                </div>
+
+                <div class="overview-item">
+                    <strong>Credits</strong>
+                    1
+                </div>
+
+                <div class="overview-item">
+                    <strong>Teaching Scheme</strong>
+                    L-0, P-2
+                </div>
+
+                <div class="overview-item">
+                    <strong>Continuous Assessment (CA)</strong>
+                    30
+                </div>
+
+                <div class="overview-item">
+                    <strong>End Semester Examination (ESE)</strong>
+                    20
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PRE-REQUISITES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Pre-requisites
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    Basic understanding of Java programming concepts,
+                    including object-oriented principles, syntax,
+                    control structures, exception handling, file I/O,
+                    and basic multithreading and applet fundamentals.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COURSE OBJECTIVES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Objectives
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ul>
+
+                    <li>
+                        To provide hands-on experience in implementing
+                        Java interfaces to achieve multiple inheritance
+                        and modular programming.
+                    </li>
+
+                    <li>
+                        To enable students to create and use Java
+                        packages for effective organization and
+                        reuse of code.
+                    </li>
+
+                    <li>
+                        To develop practical skills in multithreaded
+                        programming to manage concurrent tasks and
+                        ensure synchronization in Java.
+                    </li>
+
+                    <li>
+                        To equip students with the ability to design
+                        and deploy interactive applets and integrate
+                        them with web pages.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             COURSE OUTCOMES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Course Outcomes
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    At the end of the course, the students
+                    will be able to –
+                </p>
+
+                <ul>
+
+                    <li>
+                        <strong>CO 1:</strong>
+                        Demonstrate proficiency in defining, extending,
+                        and implementing interfaces for creating
+                        reusable and scalable applications.
+                    </li>
+
+                    <li>
+                        <strong>CO 2:</strong>
+                        Apply concepts of package creation and usage
+                        to efficiently manage Java projects.
+                    </li>
+
+                    <li>
+                        <strong>CO 3:</strong>
+                        Develop and execute multithreaded Java programs
+                        to handle concurrent processes with proper
+                        synchronization.
+                    </li>
+
+                    <li>
+                        <strong>CO 4:</strong>
+                        Create interactive applets, understand their
+                        lifecycle, and integrate them into HTML web
+                        pages effectively.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             PRACTICAL EXPERIMENTS
+        ====================================================== -->
+
+        <section id="experiments" class="syllabus-section">
+
+            <h2 class="section-title">
+                Detailed Syllabus - Practical Experiments
+            </h2>
+
+            <div class="syllabus-card">
+
+                <p>
+                    The following practical experiments are prescribed
+                    for Advanced Java Practical. Each experiment is
+                    allocated 02 practical hours.
+                </p>
+
+                <div class="table-wrapper">
+
+                    <table class="experiment-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Sr. No.</th>
+                                <th>Practical Title</th>
+                                <th>Practical Hours</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+
+                                <td>
+                                    Write a program to define and implement
+                                    an interface, showcasing multiple
+                                    inheritance by combining methods from
+                                    different interfaces.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+
+                                <td>
+                                    Extend an existing interface and
+                                    demonstrate how methods from both
+                                    the parent and child interfaces can
+                                    be used in a single class.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+
+                                <td>
+                                    Accessing interface variables:
+                                    Define an interface Constants with
+                                    a variable PI = 3.14. Create a class
+                                    Circle that uses this constant to
+                                    calculate the area of a circle.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+
+                                <td>
+                                    Create and organize classes into
+                                    packages, demonstrating how to
+                                    access and utilize classes from
+                                    different packages.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>5</td>
+
+                                <td>
+                                    Implement a program to showcase
+                                    the use of system packages
+                                    (like java.util or java.io)
+                                    and custom packages in the
+                                    same project.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>6</td>
+
+                                <td>
+                                    Hiding classes in a package:
+                                    Create a package library with
+                                    two classes Book and Librarian.
+                                    Restrict access to Librarian and
+                                    demonstrate it by trying to
+                                    access it from another class.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>7</td>
+
+                                <td>
+                                    Write a program to create and
+                                    manage multiple threads, ensuring
+                                    proper synchronization where required.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>8</td>
+
+                                <td>
+                                    Develop a program to explore thread
+                                    lifecycle methods such as starting,
+                                    stopping, and pausing threads, as
+                                    well as handling thread priorities.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>9</td>
+
+                                <td>
+                                    Create threads by extending the
+                                    Thread class: Create a program
+                                    that spawns two threads. The first
+                                    thread prints numbers from 1 to 10,
+                                    and the second thread prints
+                                    numbers from 10 to 1.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>10</td>
+
+                                <td>
+                                    Design a simple applet that
+                                    demonstrates the applet lifecycle
+                                    stages, including initialization,
+                                    running, and termination.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>11</td>
+
+                                <td>
+                                    Create an interactive applet
+                                    that accepts user input and
+                                    dynamically updates the applet's
+                                    display based on user interaction.
+                                </td>
+
+                                <td>
+                                    <span class="hours-label">02</span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             TEXT BOOKS
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Text Books
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ol>
+
+                    <li>
+                        Programming with Java – A Primer,
+                        3rd Edition, E. Balagurusamy,
+                        Mc-Graw Hill.
+                    </li>
+
+                    <li>
+                        Java: The Complete Reference,
+                        12th Edition, Herbert Schildt.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             REFERENCE BOOKS
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Reference Books
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ol>
+
+                    <li>
+                        Teach Yourself Java in 21 Days,
+                        1st Edition, Laura Lemay,
+                        Charles L. Perkins,
+                        Sams.net Publishing.
+                    </li>
+
+                    <li>
+                        The Java Programming Language,
+                        4th Edition, Ken Arnold,
+                        James Gosling, David Holmes,
+                        Addison Wesley Professional Publishers.
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ONLINE RESOURCES
+        ====================================================== -->
+
+        <section class="syllabus-section">
+
+            <h2 class="section-title">
+                Online Resources
+            </h2>
+
+            <div class="syllabus-card">
+
+                <ol>
+
+                    <li>
+                        Programming In Java, By Prof. DebasisSamanta,
+                        IIT, kharagpur.
+
+                        <br>
+
+                        <a class="resource-link"
+                           href="https://onlinecourses.nptel.ac.in/noc25_cs57/preview"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            NPTEL - Programming in Java
+
+                        </a>
+
+                    </li>
+
+                    <li>
+                        Advanced Java Full Course.
+
+                        <br>
+
+                        <a class="resource-link"
+                           href="https://www.youtube.com/watch?v=Ae-r8hsbPUo"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Advanced Java Full Course - YouTube
+
+                        </a>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             NAVIGATION
+        ====================================================== -->
+
+        <section class="course-navigation">
+
+            <a href="../advanced-java/index.html"
+               class="primary-button">
+
+                ← Back to Advanced Java
+
+            </a>
+
+            <a href="../../index.html"
+               class="primary-button">
+
+                Back to All Courses
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Parmeshwar's Academics
+            </h3>
+
+            <p>
+                Digital Learning Platform
+            </p>
+
+            <p>
+                Learn Today. Lead Tomorrow.
+            </p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+
+</html>
