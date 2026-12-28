@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Java Practical 3 | Parmeshwar's Academics</title>
+
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+
+    <style>
+        .content-card {
+            padding: 18px;
+            margin: 18px 0;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
+
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
+
+        .code-block,
+        .output-block {
+            display: block;
+            overflow-x: auto;
+            padding: 16px;
+            border-radius: 8px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 14px;
+            line-height: 1.55;
+            white-space: pre;
+        }
+
+        .code-block {
+            background: #17243a !important;
+            color: #f8fafc !important;
+        }
+
+        .output-block {
+            background: #eef2f7 !important;
+            color: #17243a !important;
+        }
+
+        .page-navigation {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 24px 0;
+            flex-wrap: wrap;
+        }
+
+        .page-navigation a {
+            color: #2563eb;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <div class="branding">
+                <h1 class="site-title">Parmeshwar's Academics</h1>
+                <p class="site-tagline">Digital Learning Platform</p>
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+                🌙
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Advanced Java Practical 3</h1>
+            <p>Accessing Interface Variables</p>
+        </div>
+    </section>
+
+
+    <main class="container">
+
+        <!-- Practical Details -->
+        <section class="content-card">
+
+            <h2>Practical No. 3</h2>
+
+            <p>
+                <strong>1. Practical No. / Experiment No.:</strong> 3
+            </p>
+
+            <p>
+                <strong>2. Title:</strong>
+                Accessing interface variables: Define an interface Constants
+                with a variable PI = 3.14. Create a class Circle that uses
+                this constant to calculate the area of a circle
+            </p>
+
+            <p>
+                <strong>3. Aim:</strong>
+                To study how variables can be declared in an interface in Java
+                and to write, compile and execute a simple Java program in
+                which an interface Constants holds the constant PI = 3.14,
+                and a class Circle that implements the interface uses that
+                constant to calculate the area of a circle.
+            </p>
+
+        </section>
+
+
+        <!-- Program -->
+        <section class="content-card">
+
+            <h2>Program</h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Define an interface Constants containing the variable PI = 3.14,
+                implement it in a class Circle, and calculate the area of a
+                circle for a given radius using that constant.
+            </p>
+
+            <h3>Java Program</h3>
+
+            <pre class="code-block"><code>// Advanced Java Practical No. 3
+
+// Program: Accessing Interface Variables
+
+// Aim: Calculate the area of a circle using
+// a constant declared inside an interface.
+
+// (a) Interface containing a constant
+
+interface Constants {
+
+    double PI = 3.14;
+
+}
+
+// (b) Class implementing the interface
+
+class Circle implements Constants {
+
+    double radius;
+
+    // Constructor
+
+    Circle(double radius) {
+
+        this.radius = radius;
+
+    }
+
+    // Method to calculate and display area
+
+    void area() {
+
+        double a = PI * radius * radius;
+
+        System.out.println("Radius : " + radius);
+
+        System.out.println("Area   : " + a);
+
+    }
+
+}
+
+// Main class
+
+public class InterfaceVariableDemo {
+
+    public static void main(String[] args) {
+
+        // Create an object of Circle class
+
+        Circle c = new Circle(7);
+
+        // Calculate and display area
+
+        c.area();
+
+        // Access constant using interface name
+
+        System.out.println(
+
+            "PI from interface : " + Constants.PI
+
+        );
+
+        // Interface constants cannot be modified.
+
+        // Constants.PI = 3.14159; // Compile-time error
+
+    }
+
+}</code></pre>
+
+        </section>
+
+
+        <!-- Compile and Execute -->
+        <section class="content-card">
+
+            <h2>Compile and Execute</h2>
+
+            <p>
+                Save the program in a file named
+                <code>InterfaceVariableDemo.java</code>.
+            </p>
+
+            <pre class="code-block"><code>javac InterfaceVariableDemo.java
+java InterfaceVariableDemo</code></pre>
+
+        </section>
+
+
+        <!-- Result -->
+        <section class="content-card">
+
+            <h2>Result</h2>
+
+            <pre class="output-block"><code>Radius : 7.0
+Area   : 153.86
+PI from interface : 3.14</code></pre>
+
+        </section>
+
+
+        <!-- Explanation -->
+        <section class="content-card">
+
+            <h2>Explanation</h2>
+
+            <ol>
+
+                <li>
+                    An interface can contain <strong>variables</strong>
+                    as well as methods. The line double PI = 3.14;
+                    inside interface Constants declares a variable that is
+                    <strong>public, static and final by default</strong>
+                    — we do not have to write these keywords, the compiler
+                    adds them. So PI is a <em>constant</em> shared by every
+                    class that uses the interface.
+                </li>
+
+                <li>
+                    Because PI is <strong>static</strong>, it belongs to
+                    the interface itself, not to any object. That is why
+                    it can be written as Constants.PI in main() without
+                    creating an object of the interface — and an interface
+                    cannot be instantiated anyway.
+                </li>
+
+                <li>
+                    The class Circle is written as class Circle implements
+                    Constants, so the constant PI becomes directly available
+                    inside the class and can be used just as PI inside the
+                    area() method. The formula used is the standard one,
+                    area = π × radius × radius, and with radius 7.0 it gives
+                    3.14 × 7.0 × 7.0 = <strong>153.86</strong>.
+                </li>
+
+                <li>
+                    PI is <strong>final</strong>, so its value cannot be
+                    changed after it is assigned. The line
+                    Constants.PI = 3.14159; has been written as a comment
+                    in the program because, if it were uncommented, the
+                    compiler would report an error — a final variable
+                    cannot be reassigned. This is the reason interface
+                    variables are used only for constants and never for
+                    values that change.
+                </li>
+
+                <li>
+                    Since the variable is <strong>public</strong>, it is
+                    visible to all classes; since it is declared in the
+                    interface, all implementing classes Circle, Rectangle
+                    or any other shape can use the same value of PI, so
+                    the constant is defined in only one place and stays
+                    consistent throughout the program.
+                </li>
+
+                <li>
+                    Note that the interface variable is not a member of
+                    the object; it belongs to the interface. The object c
+                    can read it, but it cannot give separate copies of it
+                    to different objects — exactly the behaviour required
+                    of a shared constant.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- Conclusion -->
+        <section class="content-card">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                The program was written, compiled and executed successfully.
+                The interface Constants was defined with the variable
+                PI = 3.14, the class Circle implemented the interface and
+                used the constant to compute the area of a circle of radius
+                7.0 as 153.86, and the same value was accessed directly
+                through the interface name as Constants.PI. The attempt
+                to change the constant would be a compile-time error,
+                which confirms that interface variables are public,
+                static and final by default. The aim of the practical
+                is therefore achieved.
+            </p>
+
+        </section>
+
+
+        <!-- Navigation -->
+        <div class="page-navigation">
+
+            <a href="../index.html">
+                ← Back to Practicals
+            </a>
+
+            <a href="practical4.html">
+                Next Practical: Practical 4 →
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+
+            <h3>Parmeshwar's Academics</h3>
+
+            <p>Digital Learning Platform</p>
+
+            <p>Learn Today. Lead Tomorrow.</p>
+
+            <p>
+                © 2026 Parmeshwar's Academics. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+</html>
