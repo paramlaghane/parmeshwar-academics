@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Practical 1 - Write Java Program for Creating a Thread at Parmeshwar's Academics.">
+
+    <title>Practical 1 - Creating a Thread | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="../../../assets/css/style.css">
+
+    <!-- PAGE-SPECIFIC CSS -->
+    <style>
+        .practical-content {
+            max-width: 1000px;
+            margin: 34px auto 50px;
+        }
+
+        .content-card {
+            padding: 22px;
+            margin: 22px 0;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+            line-height: 1.75;
+        }
+
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
+
+        .content-card h2 {
+            margin-top: 0;
+            border-bottom: 1px solid #d8dee8;
+            padding-bottom: 10px;
+        }
+
+        .code-block,
+        .output-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            white-space: pre;
+        }
+
+        .code-block {
+            background: #17243a !important;
+            color: #f8fafc !important;
+        }
+
+        .output-block {
+            background: #eef2f7 !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
+
+        .content-card ol,
+        .content-card ul {
+            padding-left: 25px;
+        }
+
+        .content-card li {
+            margin: 10px 0;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            border: 1px solid #d8dee8;
+            padding: 11px 12px;
+            text-align: left;
+            vertical-align: top;
+            color: #17243a;
+        }
+
+        .comparison-table th {
+            background: #eef2f7;
+            font-weight: 700;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .course-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 40px 0 50px;
+        }
+
+        @media (max-width: 600px) {
+            .content-card {
+                padding: 16px;
+            }
+
+            .code-block,
+            .output-block {
+                font-size: 0.82rem;
+            }
+
+            .comparison-table th,
+            .comparison-table td {
+                padding: 8px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <p>
+                Computer Science | Java Programming Laboratory
+            </p>
+
+            <h2>
+                Practical 1: Write Java Program for Creating a Thread
+            </h2>
+
+            <p>
+                Study the concept of multithreading in Java and
+                create threads using the Thread class and the
+                Runnable interface.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <main class="container practical-content">
+
+
+        <!-- =====================================================
+             PRACTICAL AIM
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Practical 1: Write Java Program for Creating a Thread
+            </h2>
+
+            <p>
+                <strong>Aim:</strong>
+                To study the concept of multithreading in Java and
+                to write, compile and execute simple Java programs
+                that create a thread by extending the Thread class
+                and by implementing the Runnable interface.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Program 1 – Creating a Thread by Extending the Thread Class
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Create a thread by extending the Thread class and
+                print the numbers 1 to 5 from it.
+            </p>
+
+            <pre class="code-block"><code>// Practical No. 1
+
+// Program 1: Creating a Thread by Extending Thread Class
+
+// Aim: Print numbers from 1 to 5 using a thread.
+
+class MyThread extends Thread {
+
+    // Override the run() method
+
+    public void run() {
+
+        // Print numbers from 1 to 5
+
+        for (int i = 1; i &lt;= 5; i++) {
+
+            System.out.println("Thread is running: " + i);
+
+        }
+
+    }
+
+}
+
+// Main class
+
+public class ThreadDemo {
+
+    public static void main(String[] args) {
+
+        // Step 1: Create a thread object
+
+        MyThread t = new MyThread();
+
+        // Step 2: Start the thread
+
+        t.start();
+
+    }
+
+}</code></pre>
+
+            <h3>Compile and execute</h3>
+
+            <pre class="output-block">javac ThreadDemo.java
+
+java ThreadDemo</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 RESULT
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Result
+            </h3>
+
+            <pre class="output-block">Thread is running : 1
+
+Thread is running : 2
+
+Thread is running : 3
+
+Thread is running : 4
+
+Thread is running : 5</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 EXPLANATION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Explanation
+            </h3>
+
+            <ol>
+
+                <li>
+                    A <strong>thread</strong> is a single path of
+                    execution in a program. <strong>Multithreading</strong>
+                    means two or more threads run at the same time,
+                    sharing the same memory.
+                </li>
+
+                <li>
+                    A thread is created here in <strong>three simple
+                    steps</strong>: (i) write a class MyThread that
+                    <strong>extends the Thread class</strong>,
+                    (ii) <strong>override the run() method</strong>
+                    with the work the thread must do — here a simple
+                    for loop printing 1 to 5 — and (iii) create an
+                    object of the class with new MyThread() and call
+                    start() on it. Since Thread belongs to java.lang,
+                    no import statement is required.
+                </li>
+
+                <li>
+                    <strong>start() is not the same as run().</strong>
+                    Calling start() tells the JVM to create a new
+                    thread and call run() on that new thread. If we
+                    wrote t.run() instead, the method would run on
+                    the <em>main</em> thread like an ordinary method
+                    call and no new thread would be created.
+                </li>
+
+                <li>
+                    The for loop prints the values 1 to 5 one by one,
+                    and the thread ends when run() finishes. This
+                    shows the complete life cycle in its simplest
+                    form: the thread is <strong>New</strong> after
+                    new MyThread(), becomes <strong>Runnable /
+                    Running</strong> after start(), and is
+                    <strong>Terminated</strong> when run() returns.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Program 2 – Creating a Thread by Implementing the Runnable Interface
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Create a thread by implementing the Runnable
+                interface and print the letters A to E from it.
+            </p>
+
+            <pre class="code-block"><code>// Practical No. 1
+
+// Program 2: Creating a Thread by Implementing Runnable Interface
+
+// Aim: Print letters from A to E using a Runnable task.
+
+class MyTask implements Runnable {
+
+    // Override the run() method
+
+    public void run() {
+
+        // Print letters from A to E
+
+        for (char c = 'A'; c &lt;= 'E'; c++) {
+
+            System.out.println("Task is running: " + c);
+
+        }
+
+    }
+
+}
+
+// Main class
+
+public class RunnableDemo {
+
+    public static void main(String[] args) {
+
+        // Step 1: Create an object of MyTask
+
+        MyTask task = new MyTask();
+
+        // Step 2: Create a Thread object
+
+        Thread t = new Thread(task);
+
+        // Step 3: Start the thread
+
+        t.start();
+
+    }
+
+}</code></pre>
+
+            <h3>Compile and execute</h3>
+
+            <pre class="output-block">javac RunnableDemo.java
+
+java RunnableDemo</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 RESULT
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Result
+            </h3>
+
+            <pre class="output-block">Task is running : A
+
+Task is running : B
+
+Task is running : C
+
+Task is running : D
+
+Task is running : E</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 EXPLANATION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Explanation
+            </h3>
+
+            <ol>
+
+                <li>
+                    In the <strong>second method</strong>, the class
+                    MyTask <strong>implements the Runnable
+                    interface</strong> and provides run() with the
+                    work to be done. A Runnable object is only a
+                    <em>task</em>, not a thread, so it must be handed
+                    to a Thread object: new Thread(task). Calling
+                    t.start() then runs the task in a new thread.
+                </li>
+
+                <li>
+                    The only difference from Program 1 is that the
+                    class extends no thread; instead Thread is
+                    created separately and the task object is passed
+                    to its constructor.
+                </li>
+
+                <li>
+                    The for loop uses a char variable, starting at
+                    'A' and ending at 'E', so the output shows the
+                    letters A to E.
+                </li>
+
+                <li>
+                    The Runnable method is generally preferred
+                    because Java allows only single class inheritance:
+                    a class that implements Runnable can still extend
+                    another class, and the same task object can be
+                    given to more than one thread.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =====================================================
+             DIFFERENCE BETWEEN THE TWO METHODS
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Difference between the two methods
+            </h2>
+
+            <div class="table-wrapper">
+
+                <table class="comparison-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>Point</th>
+                            <th>Extending Thread</th>
+                            <th>Implementing Runnable</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Class declaration</td>
+                            <td>class MyThread extends Thread</td>
+                            <td>class MyTask implements Runnable</td>
+                        </tr>
+
+                        <tr>
+                            <td>Thread object</td>
+                            <td>The class object itself is the thread</td>
+                            <td>A Thread object wraps the task</td>
+                        </tr>
+
+                        <tr>
+                            <td>Starting the thread</td>
+                            <td>t.start()</td>
+                            <td>new Thread(task).start()</td>
+                        </tr>
+
+                        <tr>
+                            <td>Inheritance</td>
+                            <td>Cannot extend another class</td>
+                            <td>Can still extend another class</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CONCLUSION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Conclusion
+            </h2>
+
+            <p>
+                Both programs were written, compiled and executed
+                successfully. Program 1 created a thread by extending
+                the Thread class and Program 2 created a thread by
+                implementing the Runnable interface; in both cases
+                the code inside run() was executed by the new thread
+                after calling start(). The aim of the practical is
+                therefore achieved.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             NAVIGATION
+        ====================================================== -->
+
+        <section class="course-navigation">
+
+            <a href="../index.html"
+               class="primary-button">
+
+                ← Back to Java Application Development Practical
+
+            </a>
+
+            <a href="../../../index.html"
+               class="primary-button">
+
+                Back to All Courses
+
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Parmeshwar's Academics
+            </h3>
+
+            <p>
+                Digital Learning Platform
+            </p>
+
+            <p>
+                Learn Today. Lead Tomorrow.
+            </p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+
+</html>
