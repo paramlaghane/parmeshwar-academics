@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practical No. 2 - Data Analytics Practical | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+
+    <!-- PAGE-SPECIFIC CSS -->
+    <style>
+
+        .content-card {
+            padding: 18px;
+            margin: 18px 0;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
+
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
+
+        /* Python code blocks */
+
+        .code-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            background: #17243a !important;
+            color: #f8fafc !important;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.92rem;
+            line-height: 1.6;
+            white-space: pre;
+        }
+
+        .code-block code,
+        .code-block span {
+            color: #f8fafc !important;
+        }
+
+        /* Program output */
+
+        .output-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            background: #eef2f7 !important;
+            color: #17243a !important;
+            font-family: Consolas, "Courier New", monospace;
+            line-height: 1.6;
+            white-space: pre;
+        }
+
+        .question-list li {
+            margin-bottom: 12px;
+        }
+
+        /* Mobile responsive layout */
+
+        @media (max-width: 600px) {
+
+            .content-card {
+                padding: 14px;
+            }
+
+            .code-block,
+            .output-block {
+                font-size: 0.82rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>Practical No. 2</h1>
+
+            <p>
+                Demonstrate recursive functions and lists
+            </p>
+
+            <p>
+                Practical Based on Data Analytics
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <main class="container">
+
+
+        <!-- =====================================================
+             2. TITLE
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">2. Title</h2>
+
+            <p>
+                Demonstrate recursive functions and lists
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             3. AIM
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">3. Aim</h2>
+
+            <p>
+                To study and demonstrate the use of a recursive function
+                (a function that calls itself) and of Python lists
+                (creation and list operations such as append(), insert(),
+                remove(), slicing, sort() and the built-in functions
+                len(), sum(), min(), max()) by writing and executing
+                two simple programs.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 – RECURSIVE FUNCTION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">
+                Program 1 – Recursive Function
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Find the factorial of a number using a recursive function.
+            </p>
+
+
+            <h3>Python Program</h3>
+
+            <pre class="code-block"># Practical No. 2
+
+# Program 1: Recursive Function
+
+# Aim: Find the factorial of a number using recursion.
+
+# Define a recursive function
+
+def factorial(n):
+
+    # Base case: Stop recursion
+    if n == 0 or n == 1:
+        return 1
+
+    # Recursive case: Function calls itself
+    return n * factorial(n - 1)
+
+
+# Accept input from the user
+
+n = int(input("Enter a number: "))
+
+# Check input and calculate factorial
+
+if n < 0:
+    print("Factorial is not defined for negative numbers.")
+
+else:
+    result = factorial(n)
+    print("Factorial of", n, "=", result)</pre>
+
+
+            <!-- RESULT -->
+
+            <h3>Result (sample run)</h3>
+
+            <pre class="output-block">Enter a number : 5
+
+Factorial of 5 = 120</pre>
+
+
+            <!-- EXPLANATION -->
+
+            <h3>Explanation</h3>
+
+            <ol>
+
+                <li>
+                    A <strong>recursive function</strong> is a function
+                    that calls itself. Every recursive function needs
+                    two parts: a <strong>base case</strong>, which stops
+                    the recursion, and a <strong>recursive case</strong>,
+                    which moves the problem closer to the base case.
+                </li>
+
+                <li>
+                    Here the base case is if n == 1: return 1,
+                    because 1! = 1. The recursive case is return
+                    n * factorial(n - 1), which reduces the argument
+                    by 1 on each call.
+                </li>
+
+                <li>
+                    For n = 5 the calls unwind as 5 × 4 × 3 × 2 × 1 = 120.
+                    The multiplications are pending until factorial(1)
+                    returns 1, and then the results return in reverse
+                    order, giving 120.
+                </li>
+
+                <li>
+                    The step factorial(n - 1) is what guarantees
+                    termination; if the argument were not reduced,
+                    the function would call itself forever. The
+                    n &lt; 0 check before the call handles invalid
+                    input, since factorial is not defined for
+                    negative numbers.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 – LIST OPERATIONS
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">
+                Program 2 – List Operations
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Create a list of numbers and demonstrate the basic
+                list operations — append(), insert(), remove(),
+                negative indexing, slicing, membership test with in,
+                sort(), and the functions len(), sum(), min() and max().
+            </p>
+
+
+            <h3>Python Program</h3>
+
+            <pre class="code-block"># Practical No. 2
+
+# Program 2: List Operations
+
+# Aim: Demonstrate creation and basic operations
+# on a Python list.
+
+# Create a list of numbers
+
+numbers = [45, 12, 78, 34, 56]
+
+# Display original list
+
+print("Original List:", numbers)
+
+print("Data Type:", type(numbers).__name__)
+
+print("Length:", len(numbers))
+
+# 1. Append operation
+
+numbers.append(90)
+
+print("\nAfter append(90):", numbers)
+
+# 2. Insert operation
+
+numbers.insert(2, 25)
+
+print("After insert(2, 25):", numbers)
+
+# 3. Remove operation
+
+numbers.remove(34)
+
+print("After remove(34):", numbers)
+
+# 4. Slicing operation
+
+print("\nSlicing numbers[1:4]:", numbers[1:4])
+
+# 5. Negative indexing
+
+print("Last element:", numbers[-1])
+
+# 6. Membership test
+
+print("Is 56 present in the list?", 56 in numbers)
+
+# 7. Sorting operation
+
+numbers.sort()
+
+print("\nSorted List:", numbers)
+
+# 8. Built-in functions
+
+print("\nLength:", len(numbers))
+
+print("Sum:", sum(numbers))
+
+print("Minimum:", min(numbers))
+
+print("Maximum:", max(numbers))
+
+# Calculate average
+
+average = sum(numbers) / len(numbers)
+
+print("Average:", average)</pre>
+
+
+            <!-- RESULT -->
+
+            <h3>Result</h3>
+
+            <pre class="output-block">Original        : [45, 12, 78, 34, 56] | type: list | length: 5
+
+append(90)      : [45, 12, 78, 34, 56, 90]
+
+insert(2, 25)   : [45, 12, 25, 78, 34, 56, 90]
+
+remove(34)      : [45, 12, 25, 78, 56, 90]
+
+numbers[1:4]    : [12, 25, 78]
+
+numbers[-1]     : 90
+
+56 in numbers   : True
+
+sort()          : [12, 25, 45, 56, 78, 90]
+
+len: 6 sum: 306 min: 12 max: 90
+
+mean: 51.0</pre>
+
+
+            <!-- EXPLANATION -->
+
+            <h3>Explanation</h3>
+
+            <ol>
+
+                <li>
+                    A <strong>list</strong> is an ordered collection
+                    of items written in square brackets and separated
+                    by commas. type(numbers).__name__ confirms the
+                    type is list, and len(numbers) gives 5 as the
+                    original length.
+                </li>
+
+                <li>
+                    append(90) adds an item at the <strong>end</strong>
+                    of the list, while insert(2, 25) places 25 at
+                    <strong>index 2</strong> — the third position,
+                    since indexing starts at 0 — and shifts the
+                    later items to the right.
+                </li>
+
+                <li>
+                    remove(34) deletes the first occurrence of the
+                    value 34, so the list holds 6 items afterwards.
+                </li>
+
+                <li>
+                    <strong>Slicing</strong> numbers[1:4] returns
+                    items from index 1 up to but not including
+                    index 4, giving [12, 25, 78]. A
+                    <strong>negative index</strong> counts from
+                    the end, so numbers[-1] is the last item, 90.
+                    The <strong>membership test</strong> 56 in numbers
+                    returns True because 56 is present.
+                </li>
+
+                <li>
+                    sort() rearranges the list in ascending order
+                    <strong>in place</strong>, changing the list
+                    itself to [12, 25, 45, 56, 78, 90].
+                </li>
+
+                <li>
+                    The built-in functions work directly on the list:
+                    len() returns 6 items, sum() adds them to 306,
+                    min() and max() return 12 and 90, and the mean
+                    is 306 / 6 = 51.0. These same operations —
+                    length, sum, minimum, maximum and mean — are
+                    the basic column-level statistics used later
+                    on data held in lists and arrays.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- NAVIGATION -->
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin:28px 0;">
+
+            <a href="../index.html" class="primary-button">
+                ← Back to Data Analytics Practical
+            </a>
+
+            <a href="../../../index.html" class="primary-button">
+                ← Back to All Courses
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>Parmeshwar's Academics</h3>
+
+            <p>Digital Learning Platform</p>
+
+            <p>Learn Today. Lead Tomorrow.</p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+</html>
