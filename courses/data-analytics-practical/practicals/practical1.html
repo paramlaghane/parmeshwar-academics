@@ -1,193 +1,316 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Practical No. 1 - Data Analytics Practical | Parmeshwar's Academics</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Practical No. 1 - Data Analytics Practical | Parmeshwar's Academics</title>
 
-<link rel="stylesheet" href="../../../assets/css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<style>
-.practical-meta {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 14px;
-    margin: 22px 0;
-}
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
 
-.meta-item, .content-card {
-    padding: 18px;
-    border-radius: 10px;
-    background: var(--card-bg, #fff);
-    border: 1px solid var(--border-color, #e2e8f0);
-}
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../../../assets/css/style.css">
 
-.meta-item strong {
-    display: block;
-    margin-bottom: 5px;
-}
+    <!-- PAGE-SPECIFIC CSS -->
+    <style>
 
-.content-card {
-    margin: 18px 0;
-}
+        /* Practical information cards */
 
-.code-block, .output-block {
-    overflow-x: auto;
-    padding: 18px;
-    border-radius: 8px;
-    font-family: Consolas, "Courier New", monospace;
-    line-height: 1.6;
-    white-space: pre;
-}
+        .practical-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 14px;
+            margin: 22px 0;
+        }
 
-.code-block {
-    background: #17243a;
-    color: #f8fafc;
-    font-size: 0.92rem;
-}
+        .meta-item,
+        .content-card {
+            padding: 18px;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
 
-.output-block {
-    background: #eef2f7;
-    color: #17243a;
-}
+        .meta-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #17243a !important;
+        }
 
-.table-wrapper {
-    overflow-x: auto;
-}
+        .content-card {
+            margin: 18px 0;
+        }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
 
-th, td {
-    border: 1px solid var(--border-color, #d8dee8);
-    padding: 12px;
-    text-align: left;
-}
+        /* Python code blocks */
 
-th {
-    background: var(--table-head-bg, #eef2f7);
-}
+        .code-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            background: #17243a !important;
+            color: #f8fafc !important;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.92rem;
+            line-height: 1.6;
+            white-space: pre;
+        }
 
-.question-list li {
-    margin-bottom: 12px;
-}
+        .code-block code,
+        .code-block span {
+            color: #f8fafc !important;
+        }
 
-@media (max-width: 600px) {
-    .content-card {
-        padding: 14px;
-    }
+        /* Program output */
 
-    .code-block, .output-block {
-        font-size: 0.82rem;
-    }
-}
-</style>
+        .output-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            background: #eef2f7 !important;
+            color: #17243a !important;
+            font-family: Consolas, "Courier New", monospace;
+            line-height: 1.6;
+            white-space: pre;
+        }
+
+        /* Summary table */
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        .content-card table {
+            width: 100%;
+            border-collapse: collapse;
+            color: #17243a !important;
+        }
+
+        .content-card th,
+        .content-card td {
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            text-align: left;
+            color: #17243a !important;
+        }
+
+        .content-card th {
+            background: #e8edf4 !important;
+        }
+
+        .content-card td {
+            background: #ffffff !important;
+        }
+
+        .question-list li {
+            margin-bottom: 12px;
+        }
+
+        /* Mobile responsive layout */
+
+        @media (max-width: 600px) {
+
+            .content-card {
+                padding: 14px;
+            }
+
+            .code-block,
+            .output-block {
+                font-size: 0.82rem;
+            }
+
+        }
+
+    </style>
+
 </head>
+
 
 <body>
 
-<header class="site-header">
-    <div class="container header-content">
-        <div class="branding">
-            <h1 class="site-title">Parmeshwar's Academics</h1>
-            <p class="site-tagline">Digital Learning Platform</p>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
         </div>
 
-        <button id="themeToggle" class="theme-toggle"
-            type="button" aria-label="Toggle Theme">🌙</button>
-    </div>
-</header>
+    </header>
 
-<section class="hero">
-    <div class="container">
-        <h1>Practical No. 1</h1>
-        <p>Demonstrate usage of branching and looping statements</p>
-        <p>Practical Based on Data Analytics</p>
-    </div>
-</section>
 
-<main class="container">
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
 
-    <div class="practical-meta">
+    <section class="hero">
 
-        <div class="meta-item">
-            <strong>Course</strong>
-            Practical Based on Data Analytics (ITH41MMP303)
+        <div class="container">
+
+            <h1>Practical No. 1</h1>
+
+            <p>
+                Demonstrate usage of branching and looping statements
+            </p>
+
+            <p>
+                Practical Based on Data Analytics
+            </p>
+
         </div>
 
-        <div class="meta-item">
-            <strong>Semester</strong>
-            VI
-        </div>
-
-        <div class="meta-item">
-            <strong>Practical Hours</strong>
-            2
-        </div>
-
-        <div class="meta-item">
-            <strong>Practical No. / Experiment No.</strong>
-            1
-        </div>
-
-    </div>
-
-    <section class="content-card">
-        <h2 class="section-title">3. Aim</h2>
-
-        <p>
-            To study and demonstrate the use of branching statements
-            (if–elif–else, if–else) and looping statements (for, while)
-            in Python by writing and executing two simple programs.
-        </p>
     </section>
 
-    <section class="content-card">
-        <h2 class="section-title">4. Course Outcomes Addressed</h2>
 
-        <ul>
-            <li>
-                <strong>CO2:</strong>
-                Demonstrate the use of built-in objects of Python
-            </li>
+    <main class="container">
 
-            <li>
-                <strong>CO3:</strong>
-                Demonstrate significant experience with python program
-                development environment
-            </li>
-        </ul>
-    </section>
 
-    <section class="content-card">
-        <h2 class="section-title">5. Prerequisites</h2>
+        <!-- PRACTICAL INFORMATION -->
 
-        <p>
-            Basic idea of algorithms, variables and data types, and a
-            working Python 3 installation (IDLE or Jupyter Notebook).
-        </p>
-    </section>
+        <div class="practical-meta">
 
-    <section class="content-card">
+            <div class="meta-item">
+                <strong>Course</strong>
+                Practical Based on Data Analytics (ITH41MMP303)
+            </div>
 
-        <h2 class="section-title">7. Program / Code</h2>
+            <div class="meta-item">
+                <strong>Semester</strong>
+                VI
+            </div>
 
-        <h3>Program 1: Branching Statements</h3>
+            <div class="meta-item">
+                <strong>Practical Hours</strong>
+                2
+            </div>
 
-        <p>
-            <strong>Aim:</strong>
-            Find the largest of three numbers and check whether it is
-            even or odd.
-        </p>
+            <div class="meta-item">
+                <strong>Practical No. / Experiment No.</strong>
+                1
+            </div>
 
-        <pre class="code-block"># Practical No. 1
+        </div>
+
+
+        <!-- =====================================================
+             3. AIM
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">3. Aim</h2>
+
+            <p>
+                To study and demonstrate the use of branching statements
+                (if–elif–else, if–else) and looping statements (for, while)
+                in Python by writing and executing two simple programs.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             4. COURSE OUTCOMES
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">4. Course Outcomes Addressed</h2>
+
+            <ul>
+
+                <li>
+                    <strong>CO2:</strong>
+                    Demonstrate the use of built-in objects of Python
+                </li>
+
+                <li>
+                    <strong>CO3:</strong>
+                    Demonstrate significant experience with python
+                    program development environment
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =====================================================
+             5. PREREQUISITES
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">5. Prerequisites</h2>
+
+            <p>
+                Basic idea of algorithms, variables and data types,
+                and a working Python 3 installation
+                (IDLE or Jupyter Notebook).
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             7. PROGRAM / CODE
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">7. Program / Code</h2>
+
+
+            <!-- PROGRAM 1 -->
+
+            <h3>Program 1: Branching Statements</h3>
+
+            <p>
+                <strong>Aim:</strong>
+                Find the largest of three numbers and check whether
+                it is even or odd.
+            </p>
+
+            <pre class="code-block"># Practical No. 1
 # Program 1: Branching Statements
 
 # Aim: Find the largest of three numbers
@@ -215,47 +338,60 @@ if largest % 2 == 0:
 else:
     print(largest, "is ODD")</pre>
 
-        <h3>Output</h3>
 
-        <pre class="output-block">Enter first number  : 45
+            <!-- PROGRAM 1 OUTPUT -->
+
+            <h3>Output</h3>
+
+            <pre class="output-block">Enter first number  : 45
 Enter second number : 78
 Enter third number  : 62
 Largest number is: 78
 78 is EVEN</pre>
 
-        <h3>Explanation</h3>
 
-        <ol>
-            <li>
-                The if–elif–else ladder tests the three numbers one by
-                one. a >= b and a >= c combines two comparisons using
-                and; if it is false, control passes to elif b >= c,
-                and if that is also false the else block is taken
-                automatically, so no number is left out.
-            </li>
+            <!-- PROGRAM 1 EXPLANATION -->
 
-            <li>
-                With 45, 78 and 62 the first condition fails, the
-                second (78 >= 62) is true, so largest becomes 78.
-            </li>
+            <h3>Explanation</h3>
 
-            <li>
-                The second block is a plain if–else:
-                largest % 2 == 0 uses the modulus operator, which
-                gives the remainder after division. A remainder of 0
-                means even, otherwise odd.
-            </li>
-        </ol>
+            <ol>
 
-        <h3>Program 2: Looping Statements</h3>
+                <li>
+                    The if–elif–else ladder tests the three numbers
+                    one by one. a >= b and a >= c combines two
+                    comparisons using and; if it is false, control
+                    passes to elif b >= c, and if that is also false
+                    the else block is taken automatically, so no
+                    number is left out.
+                </li>
 
-        <p>
-            <strong>Aim:</strong>
-            Generate a multiplication table using for loop and
-            calculate sum using while loop.
-        </p>
+                <li>
+                    With 45, 78 and 62 the first condition fails,
+                    the second (78 >= 62) is true, so largest
+                    becomes 78.
+                </li>
 
-        <pre class="code-block"># Practical No. 1
+                <li>
+                    The second block is a plain if–else:
+                    largest % 2 == 0 uses the modulus operator,
+                    which gives the remainder after division.
+                    A remainder of 0 means even, otherwise odd.
+                </li>
+
+            </ol>
+
+
+            <!-- PROGRAM 2 -->
+
+            <h3>Program 2: Looping Statements</h3>
+
+            <p>
+                <strong>Aim:</strong>
+                Generate a multiplication table using for loop
+                and calculate sum using while loop.
+            </p>
+
+            <pre class="code-block"># Practical No. 1
 # Program 2: Looping Statements
 
 # Aim: Generate a multiplication table using
@@ -282,9 +418,12 @@ while i <= n:
 print("\nSum of first", n,
       "natural numbers =", total)</pre>
 
-        <h3>Output (sample run)</h3>
 
-        <pre class="output-block">Enter a number : 5
+            <!-- PROGRAM 2 OUTPUT -->
+
+            <h3>Output (sample run)</h3>
+
+            <pre class="output-block">Enter a number : 5
 
 Multiplication table of 5
 
@@ -301,124 +440,183 @@ Multiplication table of 5
 
 Sum of first 5 natural numbers = 15</pre>
 
-        <h3>Explanation</h3>
 
-        <ol>
-            <li>
-                range(1, 11) generates the sequence 1, 2, … 10.
-                The upper limit 11 is <strong>not</strong> included,
-                so the table stops at 10 as expected.
-            </li>
+            <!-- PROGRAM 2 EXPLANATION -->
 
-            <li>
-                The loop body runs once for each value in the sequence.
-                On the 4th pass i is 4 and n * i gives 20, which
-                appears as 5 x 4 = 20.
-            </li>
+            <h3>Explanation</h3>
 
-            <li>
-                The while loop is different: there is no fixed sequence.
-                Before every pass it checks i <= n; while the condition
-                is true it adds i to total and then increases i by 1.
-                For n = 5 the values 1 + 2 + 3 + 4 + 5 give 15,
-                and when i becomes 6 the condition fails and the loop stops.
-            </li>
+            <ol>
 
-            <li>
-                Without the step i = i + 1 the condition would stay
-                true forever — an infinite loop — which is why every
-                while loop must change the variable it tests.
-            </li>
-        </ol>
+                <li>
+                    range(1, 11) generates the sequence 1, 2, … 10.
+                    The upper limit 11 is <strong>not</strong> included,
+                    so the table stops at 10 as expected.
+                </li>
 
-        <h3>Summary of constructs demonstrated</h3>
+                <li>
+                    The loop body runs once for each value in the
+                    sequence. On the 4th pass i is 4 and n * i
+                    gives 20, which appears as 5 x 4 = 20.
+                </li>
 
-        <div class="table-wrapper">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Program</th>
-                        <th>Branching / Looping construct shown</th>
-                    </tr>
-                </thead>
+                <li>
+                    The while loop is different: there is no fixed
+                    sequence. Before every pass it checks i <= n;
+                    while the condition is true it adds i to total
+                    and then increases i by 1. For n = 5 the values
+                    1 + 2 + 3 + 4 + 5 give 15, and when i becomes 6
+                    the condition fails and the loop stops.
+                </li>
 
-                <tbody>
-                    <tr>
-                        <td>Program 1</td>
-                        <td>if–elif–else, if–else, and in a condition</td>
-                    </tr>
+                <li>
+                    Without the step i = i + 1 the condition would
+                    stay true forever — an infinite loop — which is
+                    why every while loop must change the variable
+                    it tests.
+                </li>
 
-                    <tr>
-                        <td>Program 2</td>
-                        <td>for with range(), while with a counter</td>
-                    </tr>
-                </tbody>
-            </table>
+            </ol>
+
+
+            <!-- SUMMARY TABLE -->
+
+            <h3>Summary of constructs demonstrated</h3>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Program</th>
+                            <th>Branching / Looping construct shown</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Program 1</td>
+                            <td>
+                                if–elif–else, if–else, and in a condition
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Program 2</td>
+                            <td>
+                                for with range(), while with a counter
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             8. CONCLUSION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">8. Conclusion</h2>
+
+            <p>
+                Both programs were written and executed successfully.
+                Program 1 showed how the if–elif–else ladder selects
+                exactly one branch and how if–else performs a two-way
+                decision, while Program 2 showed fixed-count repetition
+                with for and condition-controlled repetition with while.
+                The aim of the practical is therefore achieved.
+                Both programs use only input(), print(), arithmetic
+                operators and the two statement families, so they run
+                in any Python 3 installation without any extra library.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             9. PRACTICE QUESTIONS
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2 class="section-title">9. Practice Questions</h2>
+
+            <ol class="question-list">
+
+                <li>
+                    Modify Program 1 so that it also prints the
+                    smallest of the three numbers using an elif ladder.
+                </li>
+
+                <li>
+                    Change range(1, 11) in Program 2 to range(1, 21)
+                    and note how the table extends.
+                </li>
+
+                <li>
+                    Replace the while loop in Program 2 with a for loop
+                    and verify that the sum remains 15 for n = 5.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- NAVIGATION -->
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px; margin:28px 0;">
+
+            <a href="../index.html" class="primary-button">
+                ← Back to Data Analytics Practical
+            </a>
+
+            <a href="../../../index.html" class="primary-button">
+                ← Back to All Courses
+            </a>
+
         </div>
 
-    </section>
+    </main>
 
-    <section class="content-card">
-        <h2 class="section-title">8. Conclusion</h2>
 
-        <p>
-            Both programs were written and executed successfully.
-            Program 1 showed how the if–elif–else ladder selects exactly
-            one branch and how if–else performs a two-way decision,
-            while Program 2 showed fixed-count repetition with for and
-            condition-controlled repetition with while. The aim of the
-            practical is therefore achieved. Both programs use only
-            input(), print(), arithmetic operators and the two statement
-            families, so they run in any Python 3 installation without
-            any extra library.
-        </p>
-    </section>
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
 
-    <section class="content-card">
-        <h2 class="section-title">9. Practice Questions</h2>
+    <footer>
 
-        <ol class="question-list">
-            <li>
-                Modify Program 1 so that it also prints the smallest
-                of the three numbers using an elif ladder.
-            </li>
+        <div class="container">
 
-            <li>
-                Change range(1, 11) in Program 2 to range(1, 21)
-                and note how the table extends.
-            </li>
+            <h3>Parmeshwar's Academics</h3>
 
-            <li>
-                Replace the while loop in Program 2 with a for loop
-                and verify that the sum remains 15 for n = 5.
-            </li>
-        </ol>
-    </section>
+            <p>Digital Learning Platform</p>
 
-    <div style="display:flex; flex-wrap:wrap; gap:12px; margin:28px 0;">
+            <p>Learn Today. Lead Tomorrow.</p>
 
-        <a href="../index.html" class="primary-button">
-            ← Back to Data Analytics Practical
-        </a>
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
 
-        <a href="../../../index.html" class="primary-button">
-            ← Back to All Courses
-        </a>
+        </div>
 
-    </div>
+    </footer>
 
-</main>
 
-<footer>
-    <div class="container">
-        <h3>Parmeshwar's Academics</h3>
-        <p>Digital Learning Platform</p>
-        <p>Learn Today. Lead Tomorrow.</p>
-        <p>© 2026 Parmeshwar's Academics. All Rights Reserved.</p>
-    </div>
-</footer>
+    <!-- THEME SCRIPT -->
 
-<script src="../../../assets/js/theme.js"></script>
+    <script src="../../../assets/js/theme.js"></script>
 
 </body>
 </html>
