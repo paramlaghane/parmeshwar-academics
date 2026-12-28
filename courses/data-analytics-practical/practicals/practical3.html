@@ -1,0 +1,667 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Practical 3 - Demonstrate Tuples and Sets in Python at Parmeshwar's Academics.">
+
+    <title>Practical 3 - Tuples and Sets | Parmeshwar's Academics</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet"
+          href="../../../assets/css/style.css">
+
+    <!-- PAGE-SPECIFIC CSS -->
+    <style>
+        .practical-content {
+            max-width: 1000px;
+            margin: 34px auto 50px;
+        }
+
+        .content-card {
+            padding: 22px;
+            margin: 22px 0;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+            line-height: 1.75;
+        }
+
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
+
+        .content-card h2 {
+            margin-top: 0;
+            border-bottom: 1px solid #d8dee8;
+            padding-bottom: 10px;
+        }
+
+        .code-block,
+        .output-block {
+            overflow-x: auto;
+            padding: 18px;
+            border-radius: 8px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.92rem;
+            line-height: 1.55;
+            white-space: pre;
+        }
+
+        .code-block {
+            background: #17243a !important;
+            color: #f8fafc !important;
+        }
+
+        .output-block {
+            background: #eef2f7 !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
+
+        .content-card ol,
+        .content-card ul {
+            padding-left: 25px;
+        }
+
+        .content-card li {
+            margin: 10px 0;
+        }
+
+        .course-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 40px 0 50px;
+        }
+
+        @media (max-width: 600px) {
+            .content-card {
+                padding: 16px;
+            }
+
+            .code-block,
+            .output-block {
+                font-size: 0.82rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="container header-content">
+
+            <div class="branding">
+
+                <h1 class="site-title">
+                    Parmeshwar's Academics
+                </h1>
+
+                <p class="site-tagline">
+                    Digital Learning Platform
+                </p>
+
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <p>
+                Computer Science | Data Analytics Laboratory
+            </p>
+
+            <h2>
+                Practical 3: Demonstrate Tuples and Sets
+            </h2>
+
+            <p>
+                Study and demonstrate tuple and set operations
+                in Python through two simple programs.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <main class="container practical-content">
+
+
+        <!-- =====================================================
+             PRACTICAL AIM
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Practical 3: Demonstrate Tuples and Sets
+            </h2>
+
+            <p>
+                <strong>Aim:</strong>
+                To study and demonstrate the use of tuples
+                (an ordered but immutable sequence) and sets
+                (an unordered collection of unique items) in
+                Python by writing and executing two simple programs.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 - TUPLE
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Program 1 – Tuple
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Create a tuple of days, demonstrate indexing,
+                slicing, membership test and the methods index()
+                and count(), show tuple packing and unpacking,
+                and show that a tuple cannot be modified.
+            </p>
+
+            <pre class="code-block"><code># Practical No. 3
+
+# Program 1: Tuple Operations
+
+# Aim: Create a tuple and demonstrate
+# various basic tuple operations.
+
+# (a) Create a tuple
+
+days = ("Mon", "Tue", "Wed", "Thu", "Fri")
+
+print("Original Tuple:", days)
+
+print("Data Type:", type(days).__name__)
+
+print("Length:", len(days))
+
+# (b) Indexing
+
+print("\nFirst Element:", days[0])
+
+print("Last Element:", days[-1])
+
+# (c) Slicing
+
+print("Slicing days[1:4]:", days[1:4])
+
+# (d) Membership test
+
+print("Is Wed present?", "Wed" in days)
+
+# (e) index() and count() methods
+
+print("Index of Thu:", days.index("Thu"))
+
+print("Count of Mon:", days.count("Mon"))
+
+# (f) Tuple packing and unpacking
+
+marks = (65, 72, 81)
+
+# Unpacking tuple elements
+
+m1, m2, m3 = marks
+
+print("\nUnpacked Marks:", m1, m2, m3)
+
+print("Total Marks:", m1 + m2 + m3)
+
+# (g) Demonstrate tuple immutability
+
+try:
+
+    days[0] = "Sunday"
+
+except TypeError as e:
+
+    print("\nTuple Modification Error:", e)
+
+# (h) Convert tuple into list and modify it
+
+days_list = list(days)
+
+days_list.append("Sat")
+
+# Convert list back into tuple
+
+days = tuple(days_list)
+
+print("\nTuple After Conversion:", days)</code></pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 RESULT
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Result
+            </h3>
+
+            <pre class="output-block">Tuple           : ('Mon', 'Tue', 'Wed', 'Thu', 'Fri') | type: tuple | length: 5
+
+days[0]         : Mon
+
+days[-1]        : Fri
+
+days[1:4]       : ('Tue', 'Wed', 'Thu')
+
+Wed in days     : True
+
+index of 'Thu'  : 3
+
+count of 'Mon'  : 1
+
+Unpacked marks  : 65 72 81 | total: 218
+
+days[0] = 'Sunday' -> TypeError: 'tuple' object does not support item assignment
+
+After conversion: ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat')</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 1 EXPLANATION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Explanation
+            </h3>
+
+            <ol>
+
+                <li>
+                    A <strong>tuple</strong> is an ordered
+                    collection written in round brackets, with
+                    items separated by commas.
+                    <code>type(days).__name__</code> confirms
+                    the type is tuple and <code>len(days)</code>
+                    returns 5. A single-item tuple needs a
+                    trailing comma, as in <code>(5,)</code>,
+                    because <code>(5)</code> is only a number
+                    in brackets.
+                </li>
+
+                <li>
+                    Indexing works exactly as in a list:
+                    <code>days[0]</code> is the first item Mon,
+                    and the <strong>negative index</strong>
+                    <code>days[-1]</code> counts from the end,
+                    giving Fri. <strong>Slicing</strong>
+                    <code>days[1:4]</code> returns items from
+                    index 1 up to but not including index 4,
+                    giving <code>('Tue', 'Wed', 'Thu')</code>.
+                </li>
+
+                <li>
+                    Because a tuple is ordered, the position
+                    of an item is fixed:
+                    <code>days.index("Thu")</code> returns 3,
+                    and <code>days.count("Mon")</code> returns
+                    1 because the value occurs once. The
+                    membership test <code>"Wed" in days</code>
+                    returns True.
+                </li>
+
+                <li>
+                    <strong>Packing</strong> puts several values
+                    into one tuple
+                    (<code>marks = (65, 72, 81)</code>) and
+                    <strong>unpacking</strong> assigns them to
+                    separate variables in one line. The three
+                    marks add up to 218, so this is also how a
+                    tuple can return several results from a
+                    function.
+                </li>
+
+                <li>
+                    A tuple is <strong>immutable</strong>.
+                    The statement <code>days[0] = "Sunday"</code>
+                    raises a TypeError — 'tuple' object does not
+                    support item assignment — which is caught
+                    and printed here so the program continues.
+                    To change the contents, the tuple must first
+                    be converted to a list with <code>list()</code>,
+                    modified with <code>append()</code>, and
+                    converted back with <code>tuple()</code>;
+                    the result is the 6-item tuple ending in Sat.
+                    This immutability is what makes tuples useful
+                    for fixed records such as coordinates or,
+                    in data work, the fixed shape of an array.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 - SET
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h2>
+                Program 2 – Set
+            </h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Create two sets of roll numbers, show that
+                duplicates are stored only once, add and discard
+                elements, and demonstrate the set operations
+                union, intersection, difference and symmetric
+                difference.
+            </p>
+
+            <pre class="code-block"><code># Practical No. 3
+
+# Program 2: Set Operations
+
+# Aim: Create sets and demonstrate basic set operations.
+
+# (a) Create two sets
+
+roll_a = {101, 102, 103, 104, 105}
+
+roll_b = {104, 105, 106, 107}
+
+print("Batch A:", sorted(roll_a))
+
+print("Data Type:", type(roll_a).__name__)
+
+print("Length of Batch A:", len(roll_a))
+
+print("\nBatch B:", sorted(roll_b))
+
+# (b) Demonstrate removal of duplicate elements
+
+dup = {1, 2, 2, 3, 3, 3}
+
+print("\nSet after removing duplicates:", sorted(dup))
+
+# (c) Adding and removing elements
+
+# Add an element to Batch A
+
+roll_a.add(106)
+
+print("\nAfter add(106):", sorted(roll_a))
+
+# Remove an element from Batch A
+
+roll_a.discard(102)
+
+print("After discard(102):", sorted(roll_a))
+
+# (d) Perform set operations
+
+# Union: All unique elements from both sets
+
+print("\nUnion (A | B):", sorted(roll_a | roll_b))
+
+# Intersection: Common elements in both sets
+
+print("Intersection (A & B):", sorted(roll_a & roll_b))
+
+# Difference: Elements present only in Batch A
+
+print("Difference (A - B):", sorted(roll_a - roll_b))
+
+# Symmetric Difference: Elements present in either
+# set but not in both sets
+
+print("Symmetric Difference (A ^ B):",
+      sorted(roll_a ^ roll_b))</code></pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 RESULT
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Result
+            </h3>
+
+            <pre class="output-block">Batch A         : [101, 102, 103, 104, 105] | type: set
+
+Length of A     : 5
+
+Batch B         : [104, 105, 106, 107]
+
+Duplicates      : [1, 2, 3]
+
+After add(106)  : [101, 102, 103, 104, 105, 106]
+
+After discard   : [101, 103, 104, 105, 106]
+
+Union   A | B   : [101, 103, 104, 105, 106, 107]
+
+Common  A & B   : [104, 105, 106]
+
+Only A  A - B   : [101, 103]
+
+One of  A ^ B   : [101, 103, 107]</pre>
+
+        </section>
+
+
+        <!-- =====================================================
+             PROGRAM 2 EXPLANATION
+        ====================================================== -->
+
+        <section class="content-card">
+
+            <h3>
+                Explanation
+            </h3>
+
+            <ol>
+
+                <li>
+                    A <strong>set</strong> is an unordered
+                    collection of <em>unique</em> items written
+                    in curly brackets.
+                    <code>type(roll_a).__name__</code> confirms
+                    the type is set and <code>len(roll_a)</code>
+                    returns 5 members for batch A.
+                </li>
+
+                <li>
+                    <strong>Duplicates are removed automatically.</strong>
+                    The set <code>{1, 2, 2, 3, 3, 3}</code>
+                    stores only <code>1, 2, 3</code>, so a set
+                    can be used to drop repeated values from a
+                    data list — for example, to obtain the list
+                    of distinct categories in a column.
+                </li>
+
+                <li>
+                    <code>add(106)</code> inserts one new element,
+                    and <code>discard(102)</code> removes an
+                    element; <code>discard()</code> is used
+                    instead of <code>remove()</code> because it
+                    does not raise an error when the value is
+                    absent. After these changes batch A holds
+                    101, 103, 104, 105, 106.
+                </li>
+
+                <li>
+                    The four standard <strong>set operations</strong>
+                    compare the two batches:
+
+                    <ul>
+
+                        <li>
+                            <strong>Union A | B</strong> — all
+                            students in either batch: 101, 103,
+                            104, 105, 106, 107 (6 roll numbers).
+                        </li>
+
+                        <li>
+                            <strong>Intersection A &amp; B</strong>
+                            — students present in both batches:
+                            104, 105, 106 (3 roll numbers).
+                        </li>
+
+                        <li>
+                            <strong>Difference A - B</strong>
+                            — students in batch A only: 101, 103.
+                        </li>
+
+                        <li>
+                            <strong>Symmetric difference A ^ B</strong>
+                            — students in exactly one of the two
+                            batches: 101, 103, 107.
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+                    A set is <strong>unordered</strong>, so its
+                    items have no fixed position and cannot be
+                    accessed by index. In the program every set
+                    is printed through <code>sorted()</code> so
+                    that the output appears in a fixed, readable
+                    order; in a real output the display order may
+                    differ. Sets are also faster than lists for
+                    membership checking, which is why they are
+                    used later for finding common or missing
+                    items between two data sources.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =====================================================
+             NAVIGATION
+        ====================================================== -->
+
+        <section class="course-navigation">
+
+            <a href="../index.html"
+               class="primary-button">
+
+                ← Back to Data Analytics Practical
+
+            </a>
+
+            <a href="../../../index.html"
+               class="primary-button">
+
+                Back to All Courses
+
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Parmeshwar's Academics
+            </h3>
+
+            <p>
+                Digital Learning Platform
+            </p>
+
+            <p>
+                Learn Today. Lead Tomorrow.
+            </p>
+
+            <p>
+                © 2026 Parmeshwar's Academics.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- THEME SCRIPT -->
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+
+</html>
