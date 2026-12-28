@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Practical 2 - Multiple Threads Using isAlive() and join() | Parmeshwar's Academics</title>
+
+  <link rel="stylesheet" href="../../../assets/css/style.css">
+
+  <style>
+    .content-card {
+      padding: 18px;
+      margin: 18px 0;
+      border-radius: 10px;
+      background: #ffffff !important;
+      color: #17243a !important;
+      border: 1px solid #d8dee8;
+    }
+
+    .content-card h2,
+    .content-card h3,
+    .content-card p,
+    .content-card li,
+    .content-card strong {
+      color: #17243a !important;
+    }
+
+    .code-block,
+    .output-block {
+      display: block;
+      overflow-x: auto;
+      padding: 16px;
+      border-radius: 8px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 14px;
+      line-height: 1.55;
+      white-space: pre;
+    }
+
+    .code-block {
+      background: #17243a !important;
+      color: #f8fafc !important;
+    }
+
+    .output-block {
+      background: #eef2f7 !important;
+      color: #17243a !important;
+    }
+
+    .note {
+      padding: 12px 15px;
+      border-left: 4px solid #69a7d8;
+      background: #eef6fc;
+      color: #17243a;
+      border-radius: 5px;
+    }
+
+    .page-navigation {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 24px 0;
+      flex-wrap: wrap;
+    }
+
+    .page-navigation a {
+      color: #2563eb;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-content">
+
+      <div class="branding">
+        <h1 class="site-title">Parmeshwar's Academics</h1>
+        <p class="site-tagline">Digital Learning Platform</p>
+      </div>
+
+      <button
+        id="themeToggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="Toggle Theme">
+        🌙
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Practical 2: Multiple Threads Using isAlive() and join()</h1>
+      <p>Check thread status and wait for threads to complete.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Aim -->
+    <section class="content-card">
+      <h2>Aim</h2>
+
+      <p>
+        Check thread status and wait for threads to complete.
+      </p>
+    </section>
+
+    <!-- Program -->
+    <section class="content-card">
+
+      <h2>Program: Multiple Threads Using isAlive() and join()</h2>
+
+      <p>
+        <strong>Problem Statement:</strong>
+        Create two threads, check their status using
+        <code>isAlive()</code>, and use <code>join()</code>
+        to wait for both threads to complete.
+      </p>
+
+      <h3>Java Program</h3>
+
+      <pre class="code-block"><code>// Practical No. 2
+// Program: Multiple Threads Using isAlive() and join()
+// Aim: Check thread status and wait for threads to complete.
+
+class MyThread extends Thread {
+
+    // Variable to store thread name
+    private String name;
+
+    // Constructor
+    MyThread(String name) {
+        this.name = name;
+    }
+
+    // Override the run() method
+    public void run() {
+
+        // Execute three steps
+        for (int i = 1; i &lt;= 3; i++) {
+            System.out.println(name + " : Step " + i);
+        }
+
+        System.out.println(name + " finished.");
+    }
+}
+
+// Main class
+public class ThreadJoinDemo {
+
+    public static void main(String[] args)
+            throws InterruptedException {
+
+        // Create two thread objects
+        MyThread t1 = new MyThread("Thread-1");
+        MyThread t2 = new MyThread("Thread-2");
+
+        // Check status before starting threads
+        System.out.println(
+            "Before start: t1.isAlive() = " + t1.isAlive()
+        );
+
+        // Start both threads
+        t1.start();
+        t2.start();
+
+        // Check status after starting threads
+        System.out.println(
+            "After start: t1.isAlive() = " + t1.isAlive()
+        );
+
+        // Wait for both threads to complete
+        t1.join();
+        t2.join();
+
+        // Check status after completion
+        System.out.println(
+            "After join: t1.isAlive() = " + t1.isAlive()
+        );
+
+        System.out.println(
+            "After join: t2.isAlive() = " + t2.isAlive()
+        );
+
+        System.out.println(
+            "Both threads are over. Main thread ends now."
+        );
+    }
+}</code></pre>
+
+    </section>
+
+    <!-- Compile and Execute -->
+    <section class="content-card">
+
+      <h2>Compile and Execute</h2>
+
+      <p>
+        Save the program in a file named
+        <code>ThreadJoinDemo.java</code>.
+      </p>
+
+      <pre class="code-block"><code>javac ThreadJoinDemo.java
+java ThreadJoinDemo</code></pre>
+
+    </section>
+
+    <!-- Sample Output -->
+    <section class="content-card">
+
+      <h2>Sample Output</h2>
+
+      <pre class="output-block"><code>Before start: t1.isAlive() = false
+After start: t1.isAlive() = true
+Thread-1 : Step 1
+Thread-1 : Step 2
+Thread-1 : Step 3
+Thread-1 finished.
+Thread-2 : Step 1
+Thread-2 : Step 2
+Thread-2 : Step 3
+Thread-2 finished.
+After join: t1.isAlive() = false
+After join: t2.isAlive() = false
+Both threads are over. Main thread ends now.</code></pre>
+
+      <p class="note">
+        <strong>Note:</strong>
+        This is one possible output. The order of statements printed
+        by the two threads may vary because thread scheduling is
+        controlled by the JVM. The value printed by the
+        <code>isAlive()</code> check immediately after
+        <code>start()</code> can also depend on how quickly the
+        thread completes.
+      </p>
+
+    </section>
+
+    <!-- Explanation -->
+    <section class="content-card">
+
+      <h2>Explanation</h2>
+
+      <ol>
+
+        <li>
+          <strong>Creating multiple threads:</strong>
+          Two objects, <code>t1</code> and <code>t2</code>,
+          are created from the <code>MyThread</code> class.
+          Each thread is assigned a name through the constructor.
+        </li>
+
+        <li>
+          <strong>Using the run() method:</strong>
+          The <code>run()</code> method contains a loop that
+          prints three steps, followed by a message indicating
+          that the thread has finished.
+        </li>
+
+        <li>
+          <strong>Using isAlive():</strong>
+          The <code>isAlive()</code> method checks whether a
+          thread has been started and has not yet completed.
+          It returns <code>false</code> before a thread is
+          started and after it has completed.
+        </li>
+
+        <li>
+          <strong>Using start():</strong>
+          The <code>start()</code> method starts each new thread.
+          The JVM then executes the thread's <code>run()</code>
+          method.
+        </li>
+
+        <li>
+          <strong>Using join():</strong>
+          The <code>join()</code> method makes the main thread
+          wait until the specified thread has completed its
+          execution. Here, the main thread waits for both
+          <code>t1</code> and <code>t2</code>.
+        </li>
+
+        <li>
+          <strong>Checking completion:</strong>
+          After both <code>join()</code> calls return, the
+          program checks the status of both threads. Since
+          they have completed, <code>isAlive()</code> returns
+          <code>false</code>.
+        </li>
+
+      </ol>
+
+    </section>
+
+    <!-- Important Methods -->
+    <section class="content-card">
+
+      <h2>Important Methods Used</h2>
+
+      <ul>
+
+        <li>
+          <strong>start():</strong>
+          Starts a new thread and causes its
+          <code>run()</code> method to execute.
+        </li>
+
+        <li>
+          <strong>isAlive():</strong>
+          Checks whether a thread is still alive
+          (started and not yet terminated).
+        </li>
+
+        <li>
+          <strong>join():</strong>
+          Waits for a thread to complete before the
+          current thread continues.
+        </li>
+
+        <li>
+          <strong>run():</strong>
+          Contains the task that is executed by the thread.
+        </li>
+
+      </ul>
+
+    </section>
+
+    <!-- Conclusion -->
+    <section class="content-card">
+
+      <h2>Conclusion</h2>
+
+      <p>
+        The program demonstrates the creation and execution of
+        multiple threads in Java. The <code>isAlive()</code>
+        method is used to check the status of threads, while
+        the <code>join()</code> method makes the main thread
+        wait until both threads complete their execution.
+        Thus, the aim of the practical is achieved.
+      </p>
+
+    </section>
+
+    <!-- Navigation -->
+    <div class="page-navigation">
+
+      <a href="../index.html">
+        ← Back to Practicals
+      </a>
+
+      <a href="practical1.html">
+        Previous Practical: Practical 1
+      </a>
+
+      <a href="practical3.html">
+        Next Practical: Practical 3 →
+      </a>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+
+      <h3>Parmeshwar's Academics</h3>
+
+      <p>Digital Learning Platform</p>
+
+      <p>Learn Today. Lead Tomorrow.</p>
+
+      <p>
+        © 2026 Parmeshwar's Academics. All Rights Reserved.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="../../../assets/js/theme.js"></script>
+
+</body>
+</html>
