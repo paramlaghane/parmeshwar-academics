@@ -1,0 +1,61 @@
+// Advanced Java Practical No. 2
+// Program: Extending an Interface
+// Aim: Use methods of both parent and child interfaces
+// in a single class.
+
+// (a) Parent interface
+interface Person {
+    void showName();
+}
+
+// (b) Child interface extends the parent interface
+interface Student extends Person {
+    void showMarks();
+}
+
+// (c) Class implements the child interface
+class Record implements Student {
+
+    String name;
+    int marks;
+
+    // Constructor
+    Record(String name, int marks) {
+        this.name = name;
+        this.marks = marks;
+    }
+
+    // Implement parent interface method
+    public void showName() {
+        System.out.println("Name  : " + name);
+    }
+
+    // Implement child interface method
+    public void showMarks() {
+        System.out.println("Marks : " + marks);
+    }
+}
+
+// Main class
+public class ExtendInterfaceDemo {
+
+    public static void main(String[] args) {
+
+        // Create an object of Record class
+        Record r = new Record("Rohan Patil", 78);
+
+        // Call methods using class object
+        r.showName();
+        r.showMarks();
+
+        // Access methods using child interface reference
+        Student s = r;
+
+        System.out.println(
+            "\n--- Through the child interface reference ---"
+        );
+
+        s.showName();
+        s.showMarks();
+    }
+}
