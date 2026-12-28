@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Practical 3 - values() and valueOf() | Parmeshwar's Academics</title>
+
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+
+    <style>
+        .content-card {
+            padding: 18px;
+            margin: 18px 0;
+            border-radius: 10px;
+            background: #ffffff !important;
+            color: #17243a !important;
+            border: 1px solid #d8dee8;
+        }
+
+        .content-card h2,
+        .content-card h3,
+        .content-card p,
+        .content-card li,
+        .content-card strong {
+            color: #17243a !important;
+        }
+
+        .code-block,
+        .output-block {
+            display: block;
+            overflow-x: auto;
+            padding: 16px;
+            border-radius: 8px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 14px;
+            line-height: 1.55;
+            white-space: pre;
+        }
+
+        .code-block {
+            background: #17243a !important;
+            color: #f8fafc !important;
+        }
+
+        .output-block {
+            background: #eef2f7 !important;
+            color: #17243a !important;
+        }
+
+        .page-navigation {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 24px 0;
+            flex-wrap: wrap;
+        }
+
+        .page-navigation a {
+            color: #2563eb;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-content">
+
+            <div class="branding">
+                <h1 class="site-title">Parmeshwar's Academics</h1>
+                <p class="site-tagline">Digital Learning Platform</p>
+            </div>
+
+            <button id="themeToggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle Theme">
+                🌙
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Practical 3: Write Java Program for values() and valueOf()</h1>
+            <p>
+                Demonstration of enum constants and the values()
+                and valueOf() methods in Java.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Practical Details -->
+        <section class="content-card">
+
+            <h2>Practical No. 3</h2>
+
+            <p>
+                <strong>1. Practical No. / Experiment No.:</strong>
+                3
+            </p>
+
+            <p>
+                <strong>2. Title:</strong>
+                Write Java Program for values() and valueOf()
+            </p>
+
+            <p>
+                <strong>3. Aim:</strong>
+                To study the enum data type in Java and to write,
+                compile and execute a simple Java program that uses
+                the two enum methods values() — which returns an
+                array of all enum constants — and valueOf() — which
+                returns a constant by its name.
+            </p>
+
+        </section>
+
+        <!-- Program -->
+        <section class="content-card">
+
+            <h2>Program</h2>
+
+            <p>
+                <strong>Problem:</strong>
+                Declare an enum of days of the week, display all
+                its constants using values() with a for-each loop
+                along with their positions, and fetch a particular
+                constant by name using valueOf().
+            </p>
+
+            <h3>Java Program</h3>
+
+            <pre class="code-block"><code>// Practical No. 3
+
+// Program: Demonstration of values() and valueOf() Methods
+
+// Aim: Display and retrieve enum constants using Java methods.
+
+// Declare an enumeration
+
+enum Days {
+
+    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY
+
+}
+
+// Main class
+
+public class EnumDemo {
+
+    public static void main(String[] args) {
+
+        // (a) Retrieve all enum constants using values()
+
+        Days[] all = Days.values();
+
+        System.out.println("Total Constants: " + all.length);
+
+        // Display all constants with their positions
+
+        for (Days d : all) {
+
+            System.out.println(
+
+                d + " (Position " + d.ordinal() + ")"
+
+            );
+
+        }
+
+        // (b) Retrieve a constant using valueOf()
+
+        Days d1 = Days.valueOf("WEDNESDAY");
+
+        System.out.println(
+
+            "\nvalueOf(\"WEDNESDAY\") = " + d1
+
+        );
+
+        // (c) Compare two enum constants
+
+        Days d2 = Days.MONDAY;
+
+        System.out.println(
+
+            "d1 == d2 ? " + (d1 == d2)
+
+        );
+
+    }
+
+}</code></pre>
+
+        </section>
+
+        <!-- Compile and Execute -->
+        <section class="content-card">
+
+            <h2>Compile and Execute</h2>
+
+            <p>
+                Save the program in a file named
+                <code>EnumDemo.java</code>.
+            </p>
+
+            <pre class="code-block"><code>javac EnumDemo.java
+java EnumDemo</code></pre>
+
+        </section>
+
+        <!-- Result -->
+        <section class="content-card">
+
+            <h2>Result</h2>
+
+            <pre class="output-block"><code>Total constants : 5
+
+MONDAY (position 0)
+
+TUESDAY (position 1)
+
+WEDNESDAY (position 2)
+
+THURSDAY (position 3)
+
+FRIDAY (position 4)
+
+valueOf("WEDNESDAY") = WEDNESDAY
+
+d1 == d2 ? false</code></pre>
+
+        </section>
+
+        <!-- Explanation -->
+        <section class="content-card">
+
+            <h2>Explanation</h2>
+
+            <ol>
+
+                <li>
+                    An enum (enumeration) is a special data type
+                    that holds a fixed set of named constants.
+                    Here enum Days defines the five working days
+                    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY.
+                    Each constant is automatically an object of
+                    the type Days, and the constants are numbered
+                    in the order written, starting from 0.
+                </li>
+
+                <li>
+                    values() returns an array containing all the
+                    constants of the enum
+                    <strong>in the order in which they were declared</strong>.
+                    Days[] all = Days.values() stores that array,
+                    and all.length gives 5. The for-each loop then
+                    prints each constant one by one. Because the
+                    array is available, the enum constants can be
+                    accessed by index too — Days.values()[0] is MONDAY.
+                </li>
+
+                <li>
+                    ordinal() returns the position of a constant
+                    in the declaration list — MONDAY is 0,
+                    TUESDAY is 1 and so on up to FRIDAY at 4 —
+                    which is why the loop prints MONDAY
+                    (position 0) and so on.
+                </li>
+
+                <li>
+                    valueOf() works in the opposite direction:
+                    it takes the
+                    <strong>name of a constant as a string</strong>
+                    and returns the matching constant object.
+                    Days.valueOf("WEDNESDAY") returns the constant
+                    WEDNESDAY, which is then printed. The name
+                    must match the declared constant
+                    <strong>exactly, in capital letters</strong>;
+                    a name such as "Wednesday" or "SATURDAY"
+                    does not exist in the enum and throws an
+                    IllegalArgumentException at run time.
+                </li>
+
+                <li>
+                    The comparison d1 == d2 returns false,
+                    because d1 is WEDNESDAY and d2 is MONDAY —
+                    two different constants. An enum constant
+                    can safely be compared with ==, since each
+                    constant is a single fixed object; it is
+                    also commonly used in a switch statement.
+                </li>
+
+            </ol>
+
+        </section>
+
+        <!-- Conclusion -->
+        <section class="content-card">
+
+            <h2>Conclusion</h2>
+
+            <p>
+                The program was written, compiled and executed
+                successfully. values() returned all 5 enum
+                constants in declaration order and ordinal()
+                showed their positions 0 to 4, while
+                valueOf("WEDNESDAY") returned the matching
+                constant from its name. The aim of the practical
+                is therefore achieved.
+            </p>
+
+        </section>
+
+        <!-- Navigation -->
+        <div class="page-navigation">
+
+            <a href="../index.html">
+                ← Back to Practicals
+            </a>
+
+            <a href="practical2.html">
+                Previous Practical: Practical 2
+            </a>
+
+            <a href="practical4.html">
+                Next Practical: Practical 4 →
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+
+            <h3>Parmeshwar's Academics</h3>
+
+            <p>Digital Learning Platform</p>
+
+            <p>Learn Today. Lead Tomorrow.</p>
+
+            <p>
+                © 2026 Parmeshwar's Academics. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="../../../assets/js/theme.js"></script>
+
+</body>
+</html>
